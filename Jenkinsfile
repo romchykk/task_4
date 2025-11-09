@@ -27,10 +27,9 @@ pipeline {
         always {
 
             junit(testResults: 'vs_mkr_test1/test_report.xml', skipOldReports: true, healthScaleFactor: 1.0)
-<<<<<<< HEAD
-=======
 
->>>>>>> 835a98ecbf3fc4840838d2df4eaaa21fee1a097d
+
+835a98ecbf3fc4840838d2df4eaaa21fee1a097d
             cleanWs()
         }
     }
